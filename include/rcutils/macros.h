@@ -226,6 +226,9 @@ extern "C"
 # define RCUTILS_CAN_FAIL_WITH(failure_code)
 #endif  // defined RCUTILS_ENABLE_FAULT_INJECTION
 
+/// A value that exists only to test CI: a change in another repository uses it.
+#define RCUTILS_CI_TEST_VALUE 42
+
 #ifdef __cplusplus
 }
 #endif
